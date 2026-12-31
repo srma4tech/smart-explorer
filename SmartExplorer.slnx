@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartExplorer.App/SmartExplorer.App.csproj" />
+  <Project Path="SmartExplorer.Core/SmartExplorer.Core.csproj" />
+  <Project Path="SmartExplorer.Data/SmartExplorer.Data.csproj" />
+  <Project Path="SmartExplorer.Shell/SmartExplorer.Shell.csproj" />
+</Solution>
